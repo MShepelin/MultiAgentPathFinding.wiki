@@ -1,1 +1,0 @@
-Here will be the descriptions of the task and an explanation of the A* algorithm
