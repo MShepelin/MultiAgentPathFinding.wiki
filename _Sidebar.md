@@ -1,27 +1,20 @@
 # Overview
 ### [Quick start](Quick-start)	 
-
  [Examples](Examples)
 
- [Features](Features)	
+ [Features](Features)
 
-# Test Design	
- [Interfaces](Interfaces)
+# Classes and methods
+ ["Search" class](Search-class)
+ 
+ ["WHCA" class](WHCA-class)
 
- [XML specification](XML-specification)	
+ ["Tasker" class](Tasker-class)
 
- [Test_create tool](Test_create-tool)	
+# Testing system
+ [GoogleTest support](GoogleTest-tests)
 
-# Running a test	
- [Local test](Local-test)	
+ [Testing with CMake](CMake-tests)
 
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
-
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
+# Statistics
+ [Performance table](Performance-table)
